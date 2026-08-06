@@ -30,13 +30,13 @@ export default function HomePage() {
       }}
       leftItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-double-burger-with-melted-cheese_23-2148290698.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041619434-bexiy83o.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-delicious-fast-food-meal_23-2149291685.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041668984-3xc9qipo.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/meat-salad-fast-grilled-burger_1203-4258.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041697896-u8eke56a.jpg",
         },
         {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040910848-sc69s6yf.jpg",
@@ -50,10 +50,10 @@ export default function HomePage() {
       ]}
       rightItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/eclairs-wooden-platter_114579-18540.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041792057-lw8mx51n.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-hipster-dressed-leather-jacket-eating-vegan-burger_613910-504.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041837825-0z7v26ke.jpg",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-burger-street-cafe-close-up_169016-43760.jpg",
@@ -134,7 +134,7 @@ export default function HomePage() {
         {
           title: "Salada Garden",
           description: "Opção fresca e saudável.",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-chicken-slices-with-mushed-potatoes-seasonings-wooden-desk-potato-meal-food-spicy-pepper_140725-96213.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041473130-702t57rz.jpg",
         },
         {
           title: "Milkshake Especial",
