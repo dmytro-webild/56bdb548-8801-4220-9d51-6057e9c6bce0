@@ -32,29 +32,56 @@ const ContactInline = () => {
                 className="md:max-w-8/10 text-5xl 2xl:text-6xl leading-[1.15] font-semibold text-center text-balance"
               />
 
-              <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
-                <Button text="Uber Eats" href="https://www.ubereats.com" variant="primary" />
-                <Button text="Glovo" href="https://glovoapp.com" variant="primary" />
-                <Button text="WhatsApp" href="https://wa.me/351900000000" variant="secondary" animationDelay={0.1} />
+              <p className="text-accent max-w-xl text-center text-sm md:text-base mt-2">
+                Escolha a sua loja para pedir via Uber Eats, Glovo ou diretamente pelo WhatsApp.
+              </p>
+            </div>
+
+            <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+              <div className="p-6 rounded card border border-black/10 flex flex-col justify-between gap-6 bg-background/50 text-left">
+                <div className="flex flex-col gap-2">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-xl font-bold text-foreground">HB Lisboa - Baixa</h3>
+                    <span className="text-xs px-2.5 py-1 rounded bg-primary-cta text-primary-cta-text font-semibold">Lisboa</span>
+                  </div>
+                  <p className="text-sm text-accent">Rua do Ouro 145, 1100-060 Lisboa</p>
+                  <p className="text-xs text-accent">Seg - Dom: 12:00 - 23:30</p>
+                </div>
+
+                <div className="flex flex-col gap-2 pt-4 border-t border-black/10">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-1">Links para Pedidos em Lisboa:</p>
+                  <div className="flex flex-wrap gap-2">
+                    <Button text="Uber Eats Lisboa" href="https://www.ubereats.com" variant="primary" />
+                    <Button text="Glovo Lisboa" href="https://glovoapp.com" variant="primary" />
+                    <Button text="WhatsApp Lisboa" href="https://wa.me/351910000001?text=Ola%20HB%20Lisboa" variant="secondary" />
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-6 rounded card border border-black/10 flex flex-col justify-between gap-6 bg-background/50 text-left">
+                <div className="flex flex-col gap-2">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-xl font-bold text-foreground">HB Porto - Santa Catarina</h3>
+                    <span className="text-xs px-2.5 py-1 rounded bg-primary-cta text-primary-cta-text font-semibold">Porto</span>
+                  </div>
+                  <p className="text-sm text-accent">Rua de Santa Catarina 320, 4000-443 Porto</p>
+                  <p className="text-xs text-accent">Seg - Dom: 12:00 - 23:00</p>
+                </div>
+
+                <div className="flex flex-col gap-2 pt-4 border-t border-black/10">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-1">Links para Pedidos no Porto:</p>
+                  <div className="flex flex-wrap gap-2">
+                    <Button text="Uber Eats Porto" href="https://www.ubereats.com" variant="primary" />
+                    <Button text="Glovo Porto" href="https://glovoapp.com" variant="primary" />
+                    <Button text="WhatsApp Porto" href="https://wa.me/351920000002?text=Ola%20HB%20Porto" variant="secondary" />
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 pt-8 border-t border-black/10 text-left">
-              <div className="flex flex-col gap-3">
-                <h3 className="text-xl font-bold text-foreground">As Nossas Lojas</h3>
-                <p className="text-sm text-accent">Visite-nos em Lisboa ou Porto, ou peça online com entrega rápida.</p>
-                <div className="p-4 rounded card border border-black/5">
-                  <h4 className="font-semibold text-foreground">HB Lisboa - Baixa</h4>
-                  <p className="text-xs text-accent mt-1">Rua do Ouro 145, 1100-060 Lisboa</p>
-                  <p className="text-xs text-accent mt-0.5">Seg - Dom: 12:00 - 23:30</p>
-                </div>
-                <div className="p-4 rounded card border border-black/5">
-                  <h4 className="font-semibold text-foreground">HB Porto - Santa Catarina</h4>
-                  <p className="text-xs text-accent mt-1">Rua de Santa Catarina 320, 4000-443 Porto</p>
-                  <p className="text-xs text-accent mt-0.5">Seg - Dom: 12:00 - 23:00</p>
-                </div>
-              </div>
-              <div className="w-full h-64 md:h-full min-h-[250px] rounded overflow-hidden border border-black/10">
+            <div className="w-full mt-4 pt-8 border-t border-black/10 text-left">
+              <h3 className="text-xl font-bold text-foreground mb-4">Localização das Lojas</h3>
+              <div className="w-full h-64 md:h-80 rounded overflow-hidden border border-black/10">
                 <iframe
                   title="Localização HB Hamburgueria"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.3852103402095!2d-9.141380923485773!3d38.71008097176465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193478921d23ef%3A0x863339199d750a95!2sRua%20do%20Ouro%2C%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1710000000000!5m2!1spt-PT!2spt"
