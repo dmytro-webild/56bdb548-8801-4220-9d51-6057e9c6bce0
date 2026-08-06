@@ -45,7 +45,7 @@ export default function HomePage() {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040940209-ewleunx3.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-assortment-with-nuggets-cheeseburger_23-2148314199.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041929455-e8z2dbhe.png",
         },
       ]}
       rightItems={[
@@ -56,7 +56,7 @@ export default function HomePage() {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041837825-0z7v26ke.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-burger-street-cafe-close-up_169016-43760.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041985472-xka4ml46.jpg",
         },
         {
           imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040989406-tkcfiv4u.jpg",
