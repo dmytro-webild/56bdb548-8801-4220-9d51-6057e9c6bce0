@@ -1,0 +1,341 @@
+import AboutText from '@/components/sections/about/AboutText';
+import ContactCta from '@/components/sections/contact/ContactCta';
+import FaqTwoColumn from '@/components/sections/faq/FaqTwoColumn';
+import FeaturesBorderGlow from '@/components/sections/features/FeaturesBorderGlow';
+import FeaturesImageBento from '@/components/sections/features/FeaturesImageBento';
+import HeroSplitVerticalMarqueeTall from '@/components/sections/hero/HeroSplitVerticalMarqueeTall';
+import MetricsFeatureCards from '@/components/sections/metrics/MetricsFeatureCards';
+import SocialProofMarquee from '@/components/sections/social-proof/SocialProofMarquee';
+import TeamOverlayCards from '@/components/sections/team/TeamOverlayCards';
+import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
+import { Flame, Shield, Zap } from "lucide-react";
+import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
+
+export default function HomePage() {
+  return (
+    <>
+  <div id="hero" data-section="hero">
+    <SectionErrorBoundary name="hero">
+          <HeroSplitVerticalMarqueeTall
+      tag="HB HAMBURGUERIA"
+      title="O verdadeiro sabor americano"
+      description="Hot Dogs, Smash Burgers, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
+      primaryButton={{
+        text: "Pedir Agora",
+        href: "#contact",
+      }}
+      secondaryButton={{
+        text: "Ver Menu",
+        href: "#menu",
+      }}
+      leftItems={[
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-double-burger-with-melted-cheese_23-2148290698.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-delicious-fast-food-meal_23-2149291685.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/meat-salad-fast-grilled-burger_1203-4258.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-tasty-hot-dogs-plate_23-2148768211.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-tasty-hamburger-wooden-plate-restaurant_181624-50415.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-assortment-with-nuggets-cheeseburger_23-2148314199.jpg",
+        },
+      ]}
+      rightItems={[
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/eclairs-wooden-platter_114579-18540.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-hipster-dressed-leather-jacket-eating-vegan-burger_613910-504.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-burger-street-cafe-close-up_169016-43760.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/gourmet-cheeseburger-dark-plate_84443-86481.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-cheeseburger-hot-dog_23-2148258459.jpg",
+        },
+        {
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-burger-with-veggies-meat_23-2148868241.jpg",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="about" data-section="about">
+    <SectionErrorBoundary name="about">
+          <AboutText
+      title="A nossa essência"
+      primaryButton={{
+        text: "Saber Mais",
+        href: "#",
+      }}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="features" data-section="features">
+    <SectionErrorBoundary name="features">
+          <FeaturesBorderGlow
+      tag="DIFERENCIAIS"
+      title="Por que nos escolher?"
+      description="Combinamos o sabor autêntico com a máxima qualidade."
+      features={[
+        {
+          icon: Flame,
+          title: "Ingredientes Frescos",
+          description: "Seleção diária de carne e vegetais.",
+        },
+        {
+          icon: Zap,
+          title: "Entrega Rápida",
+          description: "O seu pedido sempre quente e pronto.",
+        },
+        {
+          icon: Shield,
+          title: "Higiene Garantida",
+          description: "Normas de segurança rigorosas em toda a cozinha.",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="menu" data-section="menu">
+    <SectionErrorBoundary name="menu">
+          <FeaturesImageBento
+      tag="MENU"
+      title="Descubra os nossos favoritos"
+      description="Uma seleção única preparada com carinho."
+      items={[
+        {
+          title: "Smash Burger",
+          description: "O clássico que nunca falha.",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-tasty-looking-burger-isolated-black-surface_181624-39131.jpg",
+        },
+        {
+          title: "American Hot Dog",
+          description: "Sabor autêntico dos EUA.",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-delicious-hot-dog_23-2147684591.jpg",
+        },
+        {
+          title: "Salada Garden",
+          description: "Opção fresca e saudável.",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-chicken-slices-with-mushed-potatoes-seasonings-wooden-desk-potato-meal-food-spicy-pepper_140725-96213.jpg",
+        },
+        {
+          title: "Milkshake Especial",
+          description: "Para terminar com doçura.",
+          imageSrc: "http://img.b2bpic.net/free-photo/lychee-jelly-seasonal-fruit-beautifully-decorated-thai-dessert-concept_1150-23473.jpg",
+        },
+        {
+          title: "Batata Frita Crispy",
+          description: "O acompanhamento perfeito.",
+          imageSrc: "http://img.b2bpic.net/free-photo/crispy-golden-french-fries-close-up_84443-72275.jpg",
+        },
+        {
+          title: "Combo HB",
+          description: "A experiência completa.",
+          imageSrc: "http://img.b2bpic.net/free-photo/delightful-tasty-dessert-celebration_140725-113912.jpg",
+        },
+        {
+          title: "Bebida Gaseificada",
+          description: "Refrescância máxima.",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-ice-cubes-refreshing-drink-with-bubbles_23-2152005559.jpg",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="metrics" data-section="metrics">
+    <SectionErrorBoundary name="metrics">
+          <MetricsFeatureCards
+      tag="HB EM NÚMEROS"
+      title="Qualidade Comprovada"
+      description="Veja o impacto do nosso trabalho diário."
+      metrics={[
+        {
+          value: "10k+",
+          title: "Clientes Satisfeitos",
+          features: [
+            "Avaliação 4.8",
+            "Entrega eficiente",
+          ],
+        },
+        {
+          value: "5+",
+          title: "Cidades",
+          features: [
+            "Presença nacional",
+            "Expansão contínua",
+          ],
+        },
+        {
+          value: "20+",
+          title: "Pratos no Menu",
+          features: [
+            "Receitas únicas",
+            "Sazonalidade",
+          ],
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="team" data-section="team">
+    <SectionErrorBoundary name="team">
+          <TeamOverlayCards
+      tag="EQUIPA"
+      title="Conheça quem faz acontecer"
+      description="A nossa equipa dedicada à sua melhor experiência."
+      members={[
+        {
+          name: "João Silva",
+          role: "Gerente Geral",
+          imageSrc: "http://img.b2bpic.net/free-photo/dentist-smiling-office_1328-4082.jpg",
+        },
+        {
+          name: "Maria Sousa",
+          role: "Chef Executiva",
+          imageSrc: "http://img.b2bpic.net/free-photo/crazy-chef-happy-expression_1194-1414.jpg",
+        },
+        {
+          name: "Pedro Costa",
+          role: "Serviço de Mesa",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-girl-barista-cafe-preparing-cappuccino-coffee-machine-steaming-milk-wearing-uniform_1258-199307.jpg",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="testimonials" data-section="testimonials">
+    <SectionErrorBoundary name="testimonials">
+          <TestimonialMarqueeCards
+      tag="CLIENTES"
+      title="O que dizem sobre nós"
+      description="Histórias e opiniões de quem já provou."
+      testimonials={[
+        {
+          name: "Ana Ribeiro",
+          role: "Estudante",
+          quote: "O melhor hambúrguer que já provei, voltarei sempre!",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-street-food-fest_23-2151543762.jpg",
+        },
+        {
+          name: "Carlos Mendes",
+          role: "Consultor",
+          quote: "A rapidez de entrega é inacreditável.",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-park-eating-burger_23-2148718926.jpg",
+        },
+        {
+          name: "Sofia Lima",
+          role: "Designer",
+          quote: "Ambiente fantástico e comida deliciosa.",
+          imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-sitting-cafe_273609-6399.jpg",
+        },
+        {
+          name: "Ricardo Alves",
+          role: "Gestor",
+          quote: "Atendimento de primeira, recomendo vivamente.",
+          imageSrc: "http://img.b2bpic.net/free-photo/have-some-lemonade_1098-14642.jpg",
+        },
+        {
+          name: "Lucia Rocha",
+          role: "Arquiteta",
+          quote: "A qualidade dos ingredientes é notória.",
+          imageSrc: "http://img.b2bpic.net/free-photo/watching-funny-video-internet-with-coworkers-cafe-terrace-with-tasty-food_8353-10265.jpg",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="social-proof" data-section="social-proof">
+    <SectionErrorBoundary name="social-proof">
+          <SocialProofMarquee
+      tag="PARCEIROS"
+      title="Quem confia na HB"
+      description="As melhores marcas garantem a nossa qualidade."
+      names={[
+        "Uber Eats",
+        "Glovo",
+        "Bolt Food",
+        "Zomato",
+        "Coca-Cola",
+        "Nestlé",
+        "Hellmann's",
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="faq" data-section="faq">
+    <SectionErrorBoundary name="faq">
+          <FaqTwoColumn
+      tag="DÚVIDAS"
+      title="Perguntas Frequentes"
+      description="Tudo o que precisa de saber sobre o nosso serviço."
+      items={[
+        {
+          question: "Como posso fazer um pedido online?",
+          answer: "Através das nossas plataformas parceiras ou do nosso site.",
+        },
+        {
+          question: "Quais são as opções vegetarianas?",
+          answer: "Temos saladas e o nosso hambúrguer vegetariano exclusivo.",
+        },
+        {
+          question: "Realizam entregas ao domicílio?",
+          answer: "Sim, entregamos em toda a área metropolitana.",
+        },
+        {
+          question: "Qual é o tempo de espera habitual?",
+          answer: "Entre 30 a 45 minutos dependendo da sua localização.",
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+
+  <div id="contact" data-section="contact">
+    <SectionErrorBoundary name="contact">
+          <ContactCta
+      tag="CONTACTO"
+      text="Pronto para provar o verdadeiro sabor americano? Faça já o seu pedido."
+      primaryButton={{
+        text: "Pedir Agora",
+        href: "https://wa.me/351900000000",
+      }}
+      secondaryButton={{
+        text: "Contactar via WhatsApp",
+        href: "https://wa.me/351900000000",
+      }}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
+    </>
+  );
+}
