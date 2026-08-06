@@ -39,10 +39,10 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/meat-salad-fast-grilled-burger_1203-4258.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-tasty-hot-dogs-plate_23-2148768211.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040910848-sc69s6yf.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-tasty-hamburger-wooden-plate-restaurant_181624-50415.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040940209-ewleunx3.jpg",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/high-angle-assortment-with-nuggets-cheeseburger_23-2148314199.jpg",
@@ -59,13 +59,13 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-burger-street-cafe-close-up_169016-43760.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/gourmet-cheeseburger-dark-plate_84443-86481.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040989406-tkcfiv4u.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-cheeseburger-hot-dog_23-2148258459.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041050243-0emtw3iv.jpg",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-burger-with-veggies-meat_23-2148868241.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041085055-x6a1w76o.jpg",
         },
       ]}
       textAnimation="fade-blur"
