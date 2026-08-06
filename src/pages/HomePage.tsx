@@ -127,9 +127,9 @@ export default function HomePage() {
           imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-tasty-looking-burger-isolated-black-surface_181624-39131.jpg",
         },
         {
-          title: "American Hot Dog",
+          title: "All the burgers",
           description: "Sabor autêntico dos EUA.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-delicious-hot-dog_23-2147684591.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040818368-td5vcfcm.jpg",
         },
         {
           title: "Salada Garden",
