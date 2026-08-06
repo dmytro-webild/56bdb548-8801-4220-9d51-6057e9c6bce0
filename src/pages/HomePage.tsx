@@ -124,7 +124,7 @@ export default function HomePage() {
         {
           title: "Smash Burger",
           description: "O clássico que nunca falha.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-tasty-looking-burger-isolated-black-surface_181624-39131.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041216053-ean6tzdb.jpg",
         },
         {
           title: "All the burgers",
