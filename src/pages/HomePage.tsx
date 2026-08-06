@@ -10,38 +10,36 @@ import AboutSection from './HomePage/sections/About';
 import FeaturesSection from './HomePage/sections/Features';
 import MenuSection from './HomePage/sections/Menu';
 import MetricsSection from './HomePage/sections/Metrics';
-import TeamSection from './HomePage/sections/Team';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 import SocialProofSection from './HomePage/sections/SocialProof';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
-
 import LeadCaptureSection from './HomePage/sections/LeadCapture';
-import PartnersSection from './HomePage/sections/Partners';export default function HomePage(): React.JSX.Element {
+import PartnersSection from './HomePage/sections/Partners';
+
+export default function HomePage(): React.JSX.Element {
   return (
-<>
-  <HeroSection />
+    <>
+      <HeroSection />
       <PartnersSection />
       <LeadCaptureSection />
 
-  <AboutSection />
+      <AboutSection />
 
-  <FeaturesSection />
+      <FeaturesSection />
 
-  <MenuSection />
+      <MenuSection />
 
-  <MetricsSection />
+      <MetricsSection />
 
-  <TeamSection />
+      <TestimonialsSection />
 
-  <TestimonialsSection />
+      <SocialProofSection />
 
-  <SocialProofSection />
+      <FaqSection />
 
-  <FaqSection />
-
-  <ContactSection />
+      <ContactSection />
     </>
   );
 }
