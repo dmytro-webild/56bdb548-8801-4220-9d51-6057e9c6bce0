@@ -18,7 +18,7 @@ export default function HomePage() {
     <SectionErrorBoundary name="hero">
           <HeroSplitVerticalMarqueeTall
       tag="HB HAMBURGUERIA"
-      title="O verdadeiro sabor americano"
+      title="O verdadeiro sabor de Smash"
       description="Hot Dogs, Smash Burgers, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
       primaryButton={{
         text: "Pedir Agora",
