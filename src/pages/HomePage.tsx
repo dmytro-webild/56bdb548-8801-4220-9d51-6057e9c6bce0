@@ -139,22 +139,22 @@ export default function HomePage() {
         {
           title: "Milkshake Especial",
           description: "Para terminar com doçura.",
-          imageSrc: "http://img.b2bpic.net/free-photo/lychee-jelly-seasonal-fruit-beautifully-decorated-thai-dessert-concept_1150-23473.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042481588-eioftket.jpg",
         },
         {
           title: "Batata Frita Crispy",
           description: "O acompanhamento perfeito.",
-          imageSrc: "http://img.b2bpic.net/free-photo/crispy-golden-french-fries-close-up_84443-72275.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042578226-ig7ekgco.jpg",
         },
         {
           title: "Combo HB",
           description: "A experiência completa.",
-          imageSrc: "http://img.b2bpic.net/free-photo/delightful-tasty-dessert-celebration_140725-113912.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042539236-fxx7664c.jpg",
         },
         {
           title: "Bebida Gaseificada",
           description: "Refrescância máxima.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-ice-cubes-refreshing-drink-with-bubbles_23-2152005559.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042427283-grtdoy2y.jpg",
         },
       ]}
       textAnimation="fade-blur"
