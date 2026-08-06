@@ -33,8 +33,9 @@ const ContactInline = () => {
               />
 
               <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
-                <Button text={primaryButton.text} href={primaryButton.href} variant="primary" />
-                <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary" animationDelay={0.1} />
+                <Button text="Uber Eats" href="https://www.ubereats.com" variant="primary" />
+                <Button text="Glovo" href="https://glovoapp.com" variant="primary" />
+                <Button text="WhatsApp" href="https://wa.me/351900000000" variant="secondary" animationDelay={0.1} />
               </div>
             </div>
 
