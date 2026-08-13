@@ -51,7 +51,7 @@ const ContactInline = () => {
                 <div className="flex flex-col gap-2 pt-4 border-t border-black/10">
                   <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-1">Links para Pedidos em Lisboa:</p>
                   <div className="flex flex-wrap gap-2">
-                    <Button text="Uber Eats Lisboa" href="https://www.ubereats.com" variant="primary" />
+                    <Button text="Uber Eats Lisboa" href="https://www.ubereats.com/pt/store/hamburguer-na-chapa-lisbon/UeGnFZsKXWaPfX6pnmXlCg" variant="primary" />
                     <Button text="Glovo Lisboa" href="https://glovoapp.com" variant="primary" />
                     <Button text="WhatsApp Lisboa" href="https://wa.me/351910000001?text=Ola%20HB%20Lisboa" variant="secondary" />
                   </div>
@@ -71,7 +71,7 @@ const ContactInline = () => {
                 <div className="flex flex-col gap-2 pt-4 border-t border-black/10">
                   <p className="text-xs font-semibold uppercase tracking-wider text-accent mb-1">Links para Pedidos em Odivelas:</p>
                   <div className="flex flex-wrap gap-2">
-                    <Button text="Uber Eats Odivelas" href="https://www.ubereats.com" variant="primary" />
+                    <Button text="Uber Eats Odivelas" href="https://www.ubereats.com/pt/store/hamburguer-na-chapa/6Rymk0p8W5uE-Lc_jehyaA" variant="primary" />
                     <Button text="Glovo Odivelas" href="https://glovoapp.com" variant="primary" />
                     <Button text="WhatsApp Odivelas" href="https://wa.me/351920000002?text=Ola%20HB%20Odivelas" variant="secondary" />
                   </div>
