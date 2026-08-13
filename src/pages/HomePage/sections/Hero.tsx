@@ -12,7 +12,7 @@ export default function HeroSection(): React.JSX.Element {
               <HeroSplitVerticalMarqueeTall
           tag="HB HAMBURGUERIA"
           title="O verdadeiro sabor de Smash"
-          description="Hot Dogs, Smash Burgers, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
+          description="Hot Dogs, Classicos, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
           primaryButton={{
             text: "Pedir Agora",
             href: "#contact",
