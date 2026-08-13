@@ -26,11 +26,11 @@ export default function MenuSection(): React.JSX.Element {
             },
             {
               title: "HOT DOG",
-              description: "Opção fresca e saudável.",
+              description: "O clássico americano, com o sabor que marca.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041473130-702t57rz.jpg",
             },
             {
-              title: "Milkshake Especial",
+              title: "Hot Chicken",
               description: "Para terminar com doçura.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042481588-eioftket.jpg",
             },
