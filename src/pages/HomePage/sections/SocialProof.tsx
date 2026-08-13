@@ -11,7 +11,7 @@ export default function SocialProofSection(): React.JSX.Element {
         <SectionErrorBoundary name="social-proof">
               <SocialProofMarquee
           tag="PARCEIROS"
-          title="Lado a Lado com os Melhores"
+          title="Quem confia na HB"
           description="As melhores marcas garantem a nossa qualidade."
           names={[
             "Uber Eats",
