@@ -9,13 +9,10 @@ import SocialProofSection from './HomePage/sections/SocialProof';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
-import PartnersSection from './HomePage/sections/Partners';
-
 export default function HomePage(): React.JSX.Element {
   return (
     <>
       <HeroSection />
-      <PartnersSection />
 
       <AboutSection />
 
