@@ -1,95 +1,25 @@
-import React from "react";
-import { routes } from "@/routes";
-import NavbarCentered from "@/components/ui/NavbarCentered";
-import HeroBillboard from "@/components/sections/hero/HeroBillboard";
-import AboutTextSplit from "@/components/sections/about/AboutTextSplit";
-import FeaturesMediaGrid from "@/components/sections/features/FeaturesMediaGrid";
-import ContactCta from "@/components/sections/contact/ContactCta";
-import FooterSimple from "@/components/sections/footer/FooterSimple";
+import AboutFeaturesSplit from "@/components/sections/about/AboutFeaturesSplit";
+import Button from "@/components/ui/Button";
+import TextAnimation from "@/components/ui/TextAnimation";
+import ImageOrVideo from "@/components/ui/ImageOrVideo";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function AboutUsPage() {
-  const storeItems = [
-    {
-      title: "Loja 1 - Centro Histórico",
-      description: "A nossa primeira casa! Um espaço acolhedor e vibrante, onde a grelha nunca para e o cheiro a smash burger acabadinho de fazer domina o ar.",
-      imageSrc: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
-    },
-    {
-      title: "Loja 2 - Zona Sul",
-      description: "Conceito moderno e amplo com esplanada, perfeito para encontrar os amigos, reunir a família e saborear os nossos gelados artesanais.",
-      imageSrc: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
-    },
-  ];
-
   return (
-    <div className="min-h-screen bg-background text-foreground">
-      <NavbarCentered
-        logo="HB HAMBURGUERIA"
-        navItems={routes.map((r) => ({ name: r.label, href: r.path }))}
-        ctaButton={{ text: "Pedir Agora", href: "#" }}
-      />
-
-      <HeroBillboard
-        tag="Nossa História & Espaços"
-        title="HB HAMBURGUERIA"
-        description="O verdadeiro de Smash Hot Dogs, Clássicos, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
-        primaryButton={{ text: "Pedir Agora", href: "#" }}
-        secondaryButton={{ text: "Ver Menu", href: "#" }}
-        imageSrc="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80"
+    <>
+      <div data-webild-section="AboutFeaturesSplit"><AboutFeaturesSplit
+        tag="Nossa História"
+        title="O Verdadeiro Sabor do Smash Burger Halal"
+        description="Com duas lojas em Lisboa, a HB Hamburgueria nasceu da paixão por smash burgers artesanais, hot dogs suculentos e ingredientes 100% Halal e frescos."
+        primaryButton={{"text":"Ver Menu","href":"/menu"}}
+        secondaryButton={{"text":"Pedir Agora","href":"#order"}}
+        items={[{"icon":"Store","title":"Duas Lojas em Lisboa","description":"Espaços acolhedores e modernos para receber a comunidade com paixão."},{"icon":"Award","title":"Certificação Halal","description":"Ingredientes de altíssima qualidade com rigoroso respeito às tradições."},{"icon":"Flame","title":"Smash & Hot Dogs","description":"Crosta estaladiça, carne suculenta e molhos caseiros preparados diariamente."}]}
+        imageSrc="https://img.freepik.com/free-photo/side-view-burgers-wooden-board-table_176420-19213.jpg"
         textAnimation="slide-up"
-      />
-
-      <AboutTextSplit
-        title="Uma paixão servida com ingredientes frescos e sabor autêntico"
-        descriptions={[
-          "A HB Hamburgueria nasceu da vontade de criar o smash burger perfeito: carne prensada na chapa bem quente para criar aquela crosta estaladiça inconfundível, combinada com pão macio e molhos de receita própria.",
-          "Com o passar do tempo, expandimos o nosso menu com Hot Dogs icónicos, porções estaladiças e gelados artesanais deliciosos. Hoje contarmos com duas lojas preparadas para lhe proporcionar uma experiência gastronómica inesquecível.",
-        ]}
-        primaryButton={{ text: "Conheça o Menu", href: "#" }}
-        textAnimation="slide-up"
-      />
-
-      <FeaturesMediaGrid
-        tag="As Nossas Lojas"
-        title="Visite as Nossas Duas Unidades"
-        description="Venha conhecer de perto os nossos espaços ou faça o seu pedido online para entrega rápida."
-        items={storeItems}
-        textAnimation="slide-up"
-      />
-
-      <ContactCta
-        tag="Apetites de HB?"
-        text="O verdadeiro sabor de Smash Hamburgueria espera por si numa das nossas lojas."
-        primaryButton={{ text: "Pedir Agora", href: "#" }}
-        secondaryButton={{ text: "Ver Menu", href: "#" }}
-        textAnimation="slide-up"
-      />
-
-      <FooterSimple
-        brand="HB HAMBURGUERIA"
-        columns={[
-          {
-            title: "Menu & Lojas",
-            items: [
-              { label: "Smash Burgers", href: "#" },
-              { label: "Loja Centro", href: "#" },
-              { label: "Loja Zona Sul", href: "#" },
-            ],
-          },
-          {
-            title: "Institucional",
-            items: [
-              { label: "Sobre Nós", href: "/about-us" },
-              { label: "Contactos", href: "#" },
-            ],
-          },
-        ]}
-        copyright="© 2025 HB Hamburgueria. Todos os direitos reservados."
-        links={[
-          { label: "Política de Privacidade", href: "#" },
-          { label: "Termos de Uso", href: "#" },
-        ]}
-      />
-    </div>
+      /></div>
+      <div data-webild-section="FeaturesMediaColumns"><section aria-label="Features section" className="py-20"><div className="flex flex-col gap-8 md:gap-10"><div className="flex flex-col items-center w-content-width mx-auto gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>A Nossa História</p></div><TextAnimation text="Duas Lojas, a Mesma Paixão pelo Verdadeiro Smash" variant="slide-up" gradientText={true} tag="h2" className="md:max-w-8/10 text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-center text-balance" /><TextAnimation text="Desde o primeiro dia, a HB Hamburgueria nasceu para servir smash hot dogs, hambúrgueres artesanais 100% Halal e sobremesas inesquecíveis com ingredientes frescos." variant="slide-up" gradientText={false} tag="p" className="md:max-w-7/10 text-lg md:text-xl leading-snug text-center text-balance" /><div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3"><Button text="Ver O Nosso Menu" href="#menu" variant="primary" /><Button text="Certificado Halal" href="#halal" variant="secondary" animationDelay={0.1} /></div></div><ScrollReveal variant="fade"><div className="w-content-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-5"><div key="Loja HB Lisboa" className="flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 h-full"><div className="aspect-square rounded overflow-hidden button-secondary shadow shadow-foreground/5"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/view-luxurious-restaurant-interior_23-2150165507.jpg" /></div><div className="flex flex-col gap-1"><h3 className="text-3xl font-semibold leading-snug">Loja HB Lisboa</h3><p className="text-base leading-snug">O nosso primeiro espaço no coração da cidade, onde começou a magia dos nossos smash burgers e hot dogs artesanais.</p></div></div>
+<div key="Loja HB Margem Sul" className="flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 h-full"><div className="aspect-square rounded overflow-hidden button-secondary shadow shadow-foreground/5"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/modern-cozy-restaurant-interior-design_23-2150165481.jpg" /></div><div className="flex flex-col gap-1"><h3 className="text-3xl font-semibold leading-snug">Loja HB Margem Sul</h3><p className="text-base leading-snug">O segundo capítulo da nossa história, criado para acolher a comunidade com o mesmo sabor e dedicação diária.</p></div></div>
+<div key="Ingredientes Frescos e Halal" className="flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 h-full"><div className="aspect-square rounded overflow-hidden button-secondary shadow shadow-foreground/5"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/front-view-tasty-meat-burger-with-cheese-french-fries_23-2148816390.jpg" /></div><div className="flex flex-col gap-1"><h3 className="text-3xl font-semibold leading-snug">Ingredientes Frescos e Halal</h3><p className="text-base leading-snug">Carne fresca prensada na hora, molhos de receita própria e certificação Halal garantida em todas as nossas lojas.</p></div></div></div></ScrollReveal></div></section></div>
+    </>
   );
 }
