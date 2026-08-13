@@ -35,7 +35,9 @@ export default function Layout() {
   {
     "name": "Metrics",
     "href": "#metrics"
-  }
+  },
+  { name: "About Us", href: "/about-us" },
+
 ];
 
   return (
