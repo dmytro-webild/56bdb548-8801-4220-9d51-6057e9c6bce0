@@ -11,7 +11,7 @@ export default function HeroSection(): React.JSX.Element {
         <SectionErrorBoundary name="hero">
               <HeroSplitVerticalMarqueeTall
           tag="HB HAMBURGUERIA"
-          title="O verdadeiro sabor de Smash"
+          title="O verdadeiro de Smash"
           description="Hot Dogs, Classicos, Gelados e muito mais. Ingredientes frescos, qualidade constante, experiência memorável."
           primaryButton={{
             text: "Pedir Agora",
