@@ -58,7 +58,7 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterMinimal
       brand="HB Hamburgueria"
-      copyright="© 2024 HB Hamburgueria. Todos os direitos reservados."
+      copyright="© 2021 HB Hamburgueria. Todos os direitos reservados."
       socialLinks={[
         {
           icon: Instagram,
