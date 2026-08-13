@@ -26,12 +26,12 @@ export default function MenuSection(): React.JSX.Element {
             },
             {
               title: "HOT DOG",
-              description: "Opção fresca e saudável.",
+              description: "O clássico americano, com o sabor que marca.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041473130-702t57rz.jpg",
             },
             {
-              title: "Milkshake Especial",
-              description: "Para terminar com doçura.",
+              title: "Hot Chicken",
+              description: "Crocante por fora. Irresistível por dentro.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042481588-eioftket.jpg",
             },
             {
@@ -45,8 +45,11 @@ export default function MenuSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042539236-fxx7664c.jpg",
             },
             {
-              title: "Bebida Gaseificada",
-              description: "Refrescância máxima.",
+              title: "Double Chicken
+",
+              description: "Dois sabores. Uma só escolha.
+
+",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042427283-grtdoy2y.jpg",
             },
           ]}
