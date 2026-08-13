@@ -8,15 +8,82 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 export default function TestimonialsSection(): React.JSX.Element {
   return (
     <div id="testimonials" data-section="testimonials">
-        <SectionErrorBoundary name="testimonials">
-              <TestimonialMarqueeCards
-        tag="CLIENTES (5/5 NO GOOGLE)"
-        title="O que os nossos clientes dizem no Google"
-        description="Veja o que os nossos clientes dizem sobre a HB Hamburgueria no Google."
-        testimonials={[{"role":"Crítica do Google · 5/5","imageSrc":"http://img.b2bpic.net/free-photo/delicious-street-food-fest_23-2151543762.jpg","name":"zaza naipe","quote":"O melhor hamburguer de Portugal…"},{"quote":"🙌🏾❤️…","role":"Crítica do Google · 5/5","name":"Ailton oliveira","imageSrc":"http://img.b2bpic.net/free-photo/side-view-woman-park-eating-burger_23-2148718926.jpg"},{"quote":"Tried these smash burgers Smash Burgers 😅 and WOW… absolutely worth it 🔥🍔 …","name":"Mila","imageSrc":"http://img.b2bpic.net/free-photo/pretty-blonde-woman-sitting-cafe_273609-6399.jpg","role":"Crítica do Google · 5/5"},{"quote":"Atendimento muito bom, comida muita bem feita, ambiente organizado e limpo. Recomendoo! Pedimos um x-bacon e um xx-egg ambos com bom aspeto","role":"Crítica do Google · 5/5","name":"Beatriz Pinto","imageSrc":"http://img.b2bpic.net/free-photo/have-some-lemonade_1098-14642.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/watching-funny-video-internet-with-coworkers-cafe-terrace-with-tasty-food_8353-10265.jpg","quote":"Hamburger muito bom e com um preço razoável vs concorrência. Empregados muito simpáticos e prestáveis. …","role":"Crítica do Google · 5/5","name":"Paulo Matos"},{"role":"Crítica do Google · 5/5","imageSrc":"http://img.b2bpic.net/free-photo/delicious-street-food-fest_23-2151543762.jpg","name":"Christer Detlef","quote":"Melhores hambúrgueres que já comi, atendimento de qualidade e super amigável. Sem dúvida melhor experiência e super recomendo!!!…"},{"role":"Crítica do Google · 5/5","imageSrc":"http://img.b2bpic.net/free-photo/side-view-woman-park-eating-burger_23-2148718926.jpg","quote":"Vandaag voor het eerst geweest bij Hamburger na Chapa. Super nette en schone zaak. …","name":"Shariffa Assaouri"},{"imageSrc":"http://img.b2bpic.net/free-photo/pretty-blonde-woman-sitting-cafe_273609-6399.jpg","name":"Gagandeep Singh","quote":"A comida é bacana, pão de hambúrguer é fixe, qualidade da carne é bom. Mas só leva 10 minutos no mínimo para servir.…","role":"Crítica do Google · 5/5"},{"name":"Caré Comida","imageSrc":"http://img.b2bpic.net/free-photo/have-some-lemonade_1098-14642.jpg","quote":"Melhor relação qualidade preço da cidade no que toca a smash burgers…","role":"Crítica do Google · 5/5"},{"imageSrc":"http://img.b2bpic.net/free-photo/watching-funny-video-internet-with-coworkers-cafe-terrace-with-tasty-food_8353-10265.jpg","role":"Crítica do Google · 5/5","quote":"Já encomendamos por plataforma e já comemos no local. Comida preço / qualidade é excelente . Hamburgueres saborosos 🥰…","name":"Maria Marques"},{"imageSrc":"http://img.b2bpic.net/free-photo/delicious-street-food-fest_23-2151543762.jpg","quote":"Very nice food, cheap price, good location…","name":"Zeeshan Khalid","role":"Crítica do Google · 5/5"}]}
-        textAnimation="fade-blur"
-      />
-        </SectionErrorBoundary>
-      </div>
+      <SectionErrorBoundary name="testimonials">
+        <TestimonialMarqueeCards
+          tag="CLIENTES (5/5 NO GOOGLE)"
+          title="O que os nossos clientes dizem no Google"
+          description="Veja o que os nossos clientes dizem sobre a HB Hamburgueria no Google."
+          testimonials={[
+            {
+              name: "zaza naipe",
+              role: "Crítica do Google · 5/5",
+              quote: "O melhor hamburguer de Portugal…",
+              imageSrc: "",
+            },
+            {
+              name: "Ailton oliveira",
+              quote: "🙌🏾❤️…",
+              role: "Crítica do Google · 5/5",
+              imageSrc: "",
+            },
+            {
+              quote: "Tried these smash burgers Smash Burgers 😅 and WOW… absolutely worth it 🔥🍔 …",
+              name: "Mila",
+              role: "Crítica do Google · 5/5",
+              imageSrc: "",
+            },
+            {
+              name: "Beatriz Pinto",
+              quote: "Atendimento muito bom, comida muita bem feita, ambiente organizado e limpo. Recomendoo! Pedimos um x-bacon e um xx-egg ambos com bom aspeto",
+              role: "Crítica do Google · 5/5",
+              imageSrc: "",
+            },
+            {
+              role: "Crítica do Google · 5/5",
+              quote: "Hamburger muito bom e com um preço razoável vs concorrência. Empregados muito simpáticos e prestáveis. …",
+              name: "Paulo Matos",
+              imageSrc: "",
+            },
+            {
+              role: "Crítica do Google · 5/5",
+              quote: "Melhores hambúrgueres que já comi, atendimento de qualidade e super amigável. Sem dúvida melhor experiência e super recomendo!!!…",
+              name: "Christer Detlef",
+              imageSrc: "",
+            },
+            {
+              quote: "Vandaag voor het eerst geweest bij Hamburger na Chapa. Super nette en schone zaak. …",
+              role: "Crítica do Google · 5/5",
+              name: "Shariffa Assaouri",
+              imageSrc: "",
+            },
+            {
+              role: "Crítica do Google · 5/5",
+              quote: "A comida é bacana, pão de hambúrguer é fixe, qualidade da carne é bom. Mas só leva 10 minutos no mínimo para servir.…",
+              name: "Gagandeep Singh",
+              imageSrc: "",
+            },
+            {
+              quote: "Melhor relação qualidade preço da cidade no que toca a smash burgers…",
+              name: "Caré Comida",
+              role: "Crítica do Google · 5/5",
+              imageSrc: "",
+            },
+            {
+              role: "Crítica do Google · 5/5",
+              quote: "Já encomendamos por plataforma e já comemos no local. Comida preço / qualidade é excelente . Hamburgueres saborosos 🥰…",
+              name: "Maria Marques",
+              imageSrc: "",
+            },
+            {
+              name: "Zeeshan Khalid",
+              role: "Crítica do Google · 5/5",
+              quote: "Very nice food, cheap price, good location…",
+              imageSrc: "",
+            },
+          ]}
+          textAnimation="fade-blur"
+        />
+      </SectionErrorBoundary>
+    </div>
   );
 }
