@@ -25,7 +25,7 @@ export default function MenuSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040818368-td5vcfcm.jpg",
             },
             {
-              title: "Salada Garden",
+              title: "HOT DOG",
               description: "Opção fresca e saudável.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041473130-702t57rz.jpg",
             },
