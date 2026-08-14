@@ -40,13 +40,14 @@ export default function MenuSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042578226-ig7ekgco.jpg",
             },
             {
-              title: "Combo HB",
-              description: "A experiência completa.",
+              title: "perfeição ",
+              description: "A experiência inacreditável
+.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042539236-fxx7664c.jpg",
             },
             {
-              title: "Bebida Gaseificada",
-              description: "Refrescância máxima.",
+              title: "Double Hot Chicken ",
+              description: "dois em um",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042427283-grtdoy2y.jpg",
             },
           ]}
