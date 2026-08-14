@@ -51,7 +51,7 @@ export default function LeadCaptureSection() {
                     Receba 15% OFF no seu primeiro pedido!
                   </h3>
                   <p className="text-sm text-white/70 mt-1">
-                    Insira o seu e-mail para receber o cupão de desconto instantâneo e o nosso Guia Secreto de Smash Burgers.
+                    Insira o seu e-mail para receber o cupão de desconto instantâneo e o nosso Guia Secreto de Classicos.
                   </p>
                 </div>
 
