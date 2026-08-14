@@ -25,7 +25,7 @@ const ContactInline = () => {
               </div>
 
               <TextAnimation
-                text={"Pronto para provar o verdadeiro sabor americano? Faça já o seu pedido."}
+                text={"Pronto para provar o verdadeiro sabor ? Faça já o seu pedido."}
                 variant={"fade-blur"}
                 gradientText={true}
                 tag="h2"
