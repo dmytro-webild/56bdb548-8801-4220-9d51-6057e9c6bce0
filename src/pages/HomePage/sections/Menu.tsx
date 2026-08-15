@@ -45,9 +45,9 @@ export default function MenuSection(): React.JSX.Element {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786796038247-endsbxii.jpg",
             },
             {
-              title: "Double Hot Chicken",
-              description: "Dois em Um",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042427283-grtdoy2y.jpg",
+              title: "Tower",
+              description: "Mais alto. Mais sabor.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786796258399-ocuxv9w9.jpg",
             },
           ]}
           textAnimation="fade-blur"
