@@ -26,7 +26,7 @@ export default function MenuSection(): React.JSX.Element {
             },
             {
               title: "HOT DOG",
-              description: "O clássico americano, com o sabor que marca.",
+              description: "O clássico Hot Dog, com o sabor que marca.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041473130-702t57rz.jpg",
             },
             {
