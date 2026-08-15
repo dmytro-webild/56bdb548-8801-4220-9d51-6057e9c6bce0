@@ -15,13 +15,13 @@ export default function MenuSection(): React.JSX.Element {
           description="Uma seleção única preparada com carinho."
           items={[
             {
-              title: "Smash Burger",
+              title: "Classico",
               description: "O clássico que nunca falha.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786041216053-ean6tzdb.jpg",
             },
             {
               title: "All the burgers",
-              description: "Sabor autêntico dos EUA.",
+              description: "Sabor autêntico de Smash.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786040818368-td5vcfcm.jpg",
             },
             {
@@ -31,18 +31,18 @@ export default function MenuSection(): React.JSX.Element {
             },
             {
               title: "Hot Chicken",
-              description: "Para terminar com doçura.",
+              description: "Crocante por fora. Irresistível por dentro.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042481588-eioftket.jpg",
             },
             {
-              title: "Batata Frita Crispy",
+              title: "Batata Frita ",
               description: "O acompanhamento perfeito.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042578226-ig7ekgco.jpg",
             },
             {
-              title: "Combo HB",
-              description: "A experiência completa.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786042539236-fxx7664c.jpg",
+              title: "Wings",
+              description: "A experiência única ",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3HUqXTiqTl0uKf91cKZXGjmfRHv/uploaded-1786796038247-endsbxii.jpg",
             },
             {
               title: "Double Hot Chicken",
