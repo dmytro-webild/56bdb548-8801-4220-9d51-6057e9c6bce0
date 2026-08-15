@@ -20,7 +20,7 @@ export default function FaqSection(): React.JSX.Element {
             },
             {
               question: "Quais são as opções vegetarianas?",
-              answer: "Temos saladas e o nosso hambúrguer vegetariano exclusivo.",
+              answer: "Temos o nosso hambúrguer vegetariano exclusivo.",
             },
             {
               question: "Realizam entregas ao domicílio?",
