@@ -18,8 +18,8 @@ export default function SocialProofSection(): React.JSX.Element {
             "Glovo",
             "Bolt Food",
             "Zomato",
-            "Coca-Cola",
-            "Coca-Cola",
+            "Fuze Tea",
+            "Fuze Tea",
             "Hellmann's",
           ]}
           textAnimation="fade-blur"
